@@ -1,0 +1,11 @@
+starlette>=0.40
+uvicorn>=0.30
+pydantic>=2.5
+pillow>=10.0
+numpy>=1.26
+pypdf>=4.0
+reportlab>=4.0
+pyjwt>=2.8
+python-multipart>=0.0.9
+firebase-admin>=6.5
+onnxruntime>=1.17

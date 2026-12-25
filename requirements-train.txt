@@ -1,0 +1,7 @@
+# Only needed on the computer/Colab where you TRAIN (not on the server)
+torch
+torchvision
+onnx
+onnxscript
+pillow
+numpy

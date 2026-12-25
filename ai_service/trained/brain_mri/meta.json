@@ -1,0 +1,94 @@
+{
+  "name": "brain_mri-resnet18",
+  "task": "brain_mri",
+  "version": "2026.12.24-1813",
+  "labels": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "keywords": [
+    "brain",
+    "mri",
+    "neuro",
+    "head"
+  ],
+  "image_size": 224,
+  "dataset": "ds",
+  "split": "80/20 split from Training; Testing held out for final evaluation",
+  "train_images": 4480,
+  "val_images": 1120,
+  "metrics": {
+    "accuracy": 0.9732142857142857,
+    "balanced_accuracy": 0.9734823015087138,
+    "recall_per_class": {
+      "glioma": 0.9468085106382979,
+      "meningioma": 0.9689655172413794,
+      "notumor": 0.9818181818181818,
+      "pituitary": 0.9963369963369964
+    },
+    "confusion_matrix": [
+      [
+        267,
+        14,
+        0,
+        1
+      ],
+      [
+        2,
+        281,
+        0,
+        7
+      ],
+      [
+        1,
+        0,
+        270,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        272
+      ]
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.931875,
+    "balanced_accuracy": 0.931875,
+    "recall_per_class": {
+      "glioma": 0.7725,
+      "meningioma": 0.9775,
+      "notumor": 0.98,
+      "pituitary": 0.9975
+    },
+    "confusion_matrix": [
+      [
+        309,
+        50,
+        29,
+        12
+      ],
+      [
+        1,
+        391,
+        1,
+        7
+      ],
+      [
+        2,
+        3,
+        392,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        399
+      ]
+    ]
+  }
+}

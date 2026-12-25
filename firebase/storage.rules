@@ -1,0 +1,10 @@
+rules_version = '2';
+// Medical files are served only through the MedImaging server (Admin SDK).
+// Deny every direct client request.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+﻿services:
+  - type: web
+    name: medimaging
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: MEDIMAGING_HTTPS
+        value: "1"
+      - key: MEDIMAGING_DATA
+        value: /data
+      - key: MEDIMAGING_SEED_DEMO
+        value: "0"
+      - key: MEDIMAGING_SECRET_KEY
+        generateValue: true

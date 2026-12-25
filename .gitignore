@@ -1,0 +1,14 @@
+data/
+*.sqlite3
+*.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/shots/
+
+.venv/
+.env
+.env.*
+
+*serviceAccount*.json
+*firebase-adminsdk*.json
