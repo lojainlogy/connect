@@ -9,7 +9,7 @@ from starlette.middleware import Middleware
 from starlette.responses import FileResponse, JSONResponse, Response
 from starlette.routing import Route
 
-from . import db, routes_auth, routes_cases, routes_doctor, routes_hospital, routes_nearby, routes_history  # noqa: F401  (registers routes)
+from . import db, routes_auth, routes_cases, routes_doctor, routes_hospital, routes_nearby, routes_history, routes_device  # noqa: F401  (registers routes)
 from .web import ROUTES
 
 FRONTEND = Path(__file__).resolve().parents[2] / "frontend"
